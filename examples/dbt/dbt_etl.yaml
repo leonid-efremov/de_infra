@@ -1,0 +1,24 @@
+name: 'dbt_etl'
+version: '1.0.0'
+config-version: 1
+
+profile: 'clickhouse-service'
+
+model-paths: ["models"]
+
+target-path: "target"
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+vars:
+    iceberg:
+        catalog_path: "http://ozone-s3g:9878/mybucket/warehouse/"
+        access_key: "ozone-access-key"
+        secret_key: "ozone-secret-key"
+    db:
+        dds_stg_schema: "cryptocurrencies_project_dds_stg"
+        dds_schema: "cryptocurrencies_project_dds"
+    processing:
+        dt: "2026-01-01"

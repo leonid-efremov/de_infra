@@ -7,3 +7,5 @@ hive-metastore-client==1.0.9
 duckdb==1.4.4
 python-dotenv
 clickhouse-driver==0.2.10
+dbt-core==1.11.7
+dbt-clickhouse==1.10.0

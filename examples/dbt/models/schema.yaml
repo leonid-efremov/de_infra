@@ -1,0 +1,12 @@
+version: 1
+
+models:
+  - name: dds_stg.trade_data
+    description: STG table for dds.trade_data
+    config:
+      materialized: table
+    
+  - name: dds.trade_data
+    description: Detailed table with all data
+    config:
+      materialized: table

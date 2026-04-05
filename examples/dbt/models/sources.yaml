@@ -1,0 +1,17 @@
+version: 1
+
+sources:
+  - name: btc_raw_data
+    database: cryptocurrencies_project_raw
+    description: Loaded BTC data
+    tables:
+      - database: cryptocurrencies_project_raw
+        name: btc
+        path: cryptocurrencies_project_raw/btc
+  - name: eth_raw_data
+    database: cryptocurrencies_project_raw
+    description: Loaded ETH data
+    tables:
+      - database: cryptocurrencies_project_raw
+        name: eth
+        path: cryptocurrencies_project_raw/eth
